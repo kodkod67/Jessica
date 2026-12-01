@@ -1,2 +1,1 @@
-# Jessica
 Gif for her
